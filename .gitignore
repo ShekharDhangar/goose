@@ -74,3 +74,6 @@ result
 # Goose self-test artifacts
 gooseselftest/
 .tasks/
+
+.agents/*
+.agent

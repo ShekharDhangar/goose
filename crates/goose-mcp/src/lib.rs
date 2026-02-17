@@ -12,6 +12,7 @@ pub static APP_STRATEGY: Lazy<AppStrategyArgs> = Lazy::new(|| AppStrategyArgs {
 pub mod autovisualiser;
 pub mod computercontroller;
 pub mod developer;
+pub mod dokimi;
 pub mod mcp_server_runner;
 mod memory;
 pub mod subprocess;
@@ -20,6 +21,7 @@ pub mod tutorial;
 pub use autovisualiser::AutoVisualiserRouter;
 pub use computercontroller::ComputerControllerServer;
 pub use developer::rmcp_developer::DeveloperServer;
+pub use dokimi::DokimiServer;
 pub use memory::MemoryServer;
 pub use tutorial::TutorialServer;
 
@@ -59,5 +61,6 @@ pub static BUILTIN_EXTENSIONS: Lazy<HashMap<&'static str, SpawnServerFn>> = Lazy
         builtin!(computercontroller, ComputerControllerServer),
         builtin!(memory, MemoryServer),
         builtin!(tutorial, TutorialServer),
+        builtin!(dokimi, DokimiServer),
     ])
 });

@@ -56,6 +56,10 @@ libc = "0.2"
 # ~1000 downloads). Pinned to exact version to prevent supply chain attacks.
 mpatch = "=0.2.0"
 tokio-util = { workspace = true }
+sqlx = { version = "0.8.6", features = ["runtime-tokio", "any", "postgres", "mysql"] }
+dashmap = "6"
+sha2 = "0.10"
+futures = "0.3"
 
 [dev-dependencies]
 serial_test = { workspace = true }
